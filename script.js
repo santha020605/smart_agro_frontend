@@ -37,7 +37,7 @@ function toggleNotification() {
 
 }
 
-const apiUrl = "http://localhost:8080";
+const apiUrl = "https://smartagrobackend-production.up.railway.app";
 
 function registerFarmer() {
     const farmer = {
